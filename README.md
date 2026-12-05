@@ -119,6 +119,12 @@
       <td>Kalkulator ogrodzenia</td>
     </tr>
     <tr>
+      <td>Fence Post Concrete Calculator</td>
+      <td><a href="https://woodfencecalc.com/fence-post-concrete-calculator/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Oblicza objętość betonu i liczbę worków do osadzenia słupków ogrodzeniowych</td>
+    </tr>
+    <tr>
       <td>Wallpaper Calculator</td>
       <td><a href="https://www.omnicalculator.com/construction/wallpaper">Go to Tool</a></td>
       <td>—</td>
