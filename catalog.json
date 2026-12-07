@@ -66,6 +66,16 @@
     "maintainer_tool": true
   },
   {
+    "id": "easy-tile-layout-calculator",
+    "name": "Easy Tile Layout Calculator",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Visual tile layout with edge cuts and an estimated tile count",
+    "desc_pl": "Wizualny plan ułożenia płytek z liniami cięcia i szacunkową liczbą płytek",
+    "url_en": "https://easytilecalculator.com/tile-layout-calculator/",
+    "maintainer_tool": false
+  },
+  {
     "id": "flooring-calculator",
     "name": "Flooring Calculator",
     "category": "calculators",

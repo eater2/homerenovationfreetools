@@ -65,6 +65,12 @@
       <td>Kalkulatory PRO dla fachowców – elektryka, klimatyzacja, glazura, pompy ciepła i inne</td>
     </tr>
     <tr>
+      <td>Easy Tile Layout Calculator</td>
+      <td><a href="https://easytilecalculator.com/tile-layout-calculator/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Wizualny plan ułożenia płytek z liniami cięcia i szacunkową liczbą płytek</td>
+    </tr>
+    <tr>
       <td>Flooring Calculator</td>
       <td><a href="https://measuresquare.com/tools/flooring-calculator/">Go to Tool</a></td>
       <td>—</td>

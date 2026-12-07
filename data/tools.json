@@ -71,6 +71,13 @@
           "own": true
         },
         {
+          "id": "easy-tile-layout-calculator",
+          "name": "Easy Tile Layout Calculator",
+          "en": "https://easytilecalculator.com/tile-layout-calculator/",
+          "desc_pl": "Wizualny plan ułożenia płytek z liniami cięcia i szacunkową liczbą płytek",
+          "desc_en": "Visual tile layout with edge cuts and an estimated tile count"
+        },
+        {
           "id": "flooring-calculator",
           "name": "Flooring Calculator",
           "en": "https://measuresquare.com/tools/flooring-calculator/",
