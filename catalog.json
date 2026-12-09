@@ -66,6 +66,16 @@
     "maintainer_tool": true
   },
   {
+    "id": "yard-wall-tile-layout",
+    "name": "Yard & Wall Tile Layout & Grout Planner",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Compare tile patterns and estimate whole boxes, mortar and grout for each surface.",
+    "desc_pl": "Porównuje układy płytek i oblicza liczbę pełnych opakowań oraz ilość kleju i fugi.",
+    "url_en": "https://yardandwall.com/tools/tile/",
+    "maintainer_tool": false
+  },
+  {
     "id": "flooring-calculator",
     "name": "Flooring Calculator",
     "category": "calculators",
