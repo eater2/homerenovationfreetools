@@ -65,6 +65,12 @@
       <td>Kalkulatory PRO dla fachowców – elektryka, klimatyzacja, glazura, pompy ciepła i inne</td>
     </tr>
     <tr>
+      <td>Yard &amp; Wall Tile Layout &amp; Grout Planner</td>
+      <td><a href="https://yardandwall.com/tools/tile/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Porównuje układy płytek i oblicza liczbę pełnych opakowań oraz ilość kleju i fugi.</td>
+    </tr>
+    <tr>
       <td>Flooring Calculator</td>
       <td><a href="https://measuresquare.com/tools/flooring-calculator/">Go to Tool</a></td>
       <td>—</td>

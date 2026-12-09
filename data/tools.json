@@ -71,6 +71,13 @@
           "own": true
         },
         {
+          "id": "yard-wall-tile-layout",
+          "name": "Yard & Wall Tile Layout & Grout Planner",
+          "en": "https://yardandwall.com/tools/tile/",
+          "desc_pl": "Porównuje układy płytek i oblicza liczbę pełnych opakowań oraz ilość kleju i fugi.",
+          "desc_en": "Compare tile patterns and estimate whole boxes, mortar and grout for each surface."
+        },
+        {
           "id": "flooring-calculator",
           "name": "Flooring Calculator",
           "en": "https://measuresquare.com/tools/flooring-calculator/",
