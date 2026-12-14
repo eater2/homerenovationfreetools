@@ -288,6 +288,13 @@
           "desc_en": "Square footage of rooms and lots"
         },
         {
+          "id": "sqfeet-calculator-pro",
+          "name": "SqFeet Calculator Pro",
+          "en": "https://sqfeetcalculatorpro.com/",
+          "desc_pl": "Kalkulator powierzchni – metraż pomieszczeń, materiały i koszty remontu",
+          "desc_en": "Square footage calculator for rooms and odd shapes — multi-room totals, material and waste estimates for flooring, tile, paint and concrete"
+        },
+        {
           "id": "plywood-calculator",
           "name": "Plywood Calculator",
           "en": "https://www.omnicalculator.com/construction/plywood",
