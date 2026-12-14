@@ -251,6 +251,12 @@
       <td>Kalkulator powierzchni – metraż pomieszczeń i działki</td>
     </tr>
     <tr>
+      <td>SqFeet Calculator Pro</td>
+      <td><a href="https://sqfeetcalculatorpro.com/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Kalkulator powierzchni – metraż pomieszczeń, materiały i koszty remontu</td>
+    </tr>
+    <tr>
       <td>Plywood Calculator</td>
       <td><a href="https://www.omnicalculator.com/construction/plywood">Go to Tool</a></td>
       <td>—</td>
