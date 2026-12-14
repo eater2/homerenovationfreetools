@@ -376,6 +376,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "sqfeet-calculator-pro",
+    "name": "SqFeet Calculator Pro",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Square footage calculator for rooms and odd shapes — multi-room totals, material and waste estimates for flooring, tile, paint and concrete",
+    "desc_pl": "Kalkulator powierzchni – metraż pomieszczeń, materiały i koszty remontu",
+    "url_en": "https://sqfeetcalculatorpro.com/",
+    "maintainer_tool": false
+  },
+  {
     "id": "plywood-calculator",
     "name": "Plywood Calculator",
     "category": "calculators",
