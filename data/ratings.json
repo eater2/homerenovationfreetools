@@ -6,17 +6,17 @@
         "rating": 1.0,
         "count": 1,
         "url": "https://sourceforge.net/software/product/Angi/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       },
       {
         "source": "appstore",
         "app": "Angi: Find Local Home Services",
         "rating": 4.54,
-        "count": 116854,
+        "count": 116933,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id432633172",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "ar-ruler-app": [
@@ -24,23 +24,23 @@
         "source": "appstore",
         "app": "AR Ruler: Digital Tape Measure",
         "rating": 4.65,
-        "count": 980,
+        "count": 982,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1326773975",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "bark": [
       {
         "source": "appstore",
         "app": "Bark: Great pros, found fast",
-        "rating": 4.67,
-        "count": 238,
+        "rating": 4.68,
+        "count": 247,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id6738500754",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "cedreo": [
@@ -49,7 +49,7 @@
         "rating": 5.0,
         "count": 2,
         "url": "https://sourceforge.net/software/product/Cedreo/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "color-portfolio-benjamin-moore": [
@@ -57,11 +57,11 @@
         "source": "appstore",
         "app": "Color Portfolio",
         "rating": 4.5,
-        "count": 11751,
+        "count": 11752,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1490161691",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "coohom": [
@@ -70,7 +70,7 @@
         "rating": 4.8,
         "count": 20,
         "url": "https://sourceforge.net/software/product/Coohom/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       },
       {
         "source": "appstore",
@@ -80,7 +80,7 @@
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1612012737",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "dreamplan-home-design": [
@@ -89,7 +89,7 @@
         "rating": 1.0,
         "count": 1,
         "url": "https://sourceforge.net/software/product/DreamPlan-Home-Design/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "dulux-visualizer": [
@@ -101,7 +101,7 @@
         "price": "Free",
         "country": "gb",
         "url": "https://apps.apple.com/gb/app/id404007106",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "foyr-neo": [
@@ -110,17 +110,17 @@
         "rating": 3.8,
         "count": 4,
         "url": "https://sourceforge.net/software/product/Foyr-Neo/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "freecad": [
       {
         "source": "github",
         "repo": "FreeCAD/FreeCAD",
-        "stars": 36277,
-        "pushed_at": "2026-12-07",
+        "stars": 36562,
+        "pushed_at": "2026-12-14",
         "url": "https://github.com/FreeCAD/FreeCAD",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "home-design-3d": [
@@ -129,7 +129,7 @@
         "rating": 2.0,
         "count": 1,
         "url": "https://sourceforge.net/software/product/Home-Design-3D/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "home-design-3d-mobile": [
@@ -137,11 +137,11 @@
         "source": "appstore",
         "app": "Home Design 3D: Draw & Plan",
         "rating": 4.32,
-        "count": 105206,
+        "count": 105248,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id463768717",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "homebyme": [
@@ -149,11 +149,11 @@
         "source": "appstore",
         "app": "HomeByMe - House Planner 3D",
         "rating": 4.63,
-        "count": 3019,
+        "count": 3020,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1465715066",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "homestyler": [
@@ -161,11 +161,11 @@
         "source": "appstore",
         "app": "Homestyler-AI Room Planner",
         "rating": 4.42,
-        "count": 5571,
+        "count": 5572,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id601137449",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "homezada": [
@@ -174,7 +174,7 @@
         "rating": 1.0,
         "count": 1,
         "url": "https://sourceforge.net/software/product/HomeZada/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       },
       {
         "source": "appstore",
@@ -184,7 +184,7 @@
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id473722482",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "houzz": [
@@ -192,11 +192,11 @@
         "source": "appstore",
         "app": "Houzz - Home Design & Remodel",
         "rating": 4.84,
-        "count": 325367,
+        "count": 325457,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id399563465",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "iscape": [
@@ -204,21 +204,21 @@
         "source": "appstore",
         "app": "iScape: Landscape Design",
         "rating": 4.6,
-        "count": 28862,
+        "count": 28866,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id439688430",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "librecad": [
       {
         "source": "github",
         "repo": "LibreCAD/LibreCAD",
-        "stars": 6677,
-        "pushed_at": "2026-12-07",
+        "stars": 6692,
+        "pushed_at": "2026-12-14",
         "url": "https://github.com/LibreCAD/LibreCAD",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "magicplan": [
@@ -226,11 +226,11 @@
         "source": "appstore",
         "app": "magicplan",
         "rating": 4.66,
-        "count": 41511,
+        "count": 41550,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id427424432",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "measure-apple": [
@@ -238,11 +238,11 @@
         "source": "appstore",
         "app": "Measure",
         "rating": 3.04,
-        "count": 1883,
+        "count": 1887,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1383426740",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "oferteo-pl": [
@@ -250,11 +250,11 @@
         "source": "appstore",
         "app": "Oferteo znajdź Wykonawcę",
         "rating": 4.82,
-        "count": 1518,
+        "count": 1526,
         "price": "Free",
         "country": "pl",
         "url": "https://apps.apple.com/pl/app/id1621301704",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "pinterest": [
@@ -262,11 +262,11 @@
         "source": "appstore",
         "app": "Pinterest",
         "rating": 4.78,
-        "count": 5848453,
+        "count": 5854793,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id429047995",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "planner-5d": [
@@ -275,7 +275,7 @@
         "rating": 3.0,
         "count": 2,
         "url": "https://sourceforge.net/software/product/Planner-5D/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "planner-5d-mobile": [
@@ -283,11 +283,11 @@
         "source": "appstore",
         "app": "Planner 5D: AI Home Design",
         "rating": 4.35,
-        "count": 43404,
+        "count": 43578,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id606173978",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "polycam": [
@@ -295,11 +295,11 @@
         "source": "appstore",
         "app": "Polycam 3D Scanner & Modeling",
         "rating": 4.64,
-        "count": 44426,
+        "count": 44507,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1532482376",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "porch": [
@@ -311,7 +311,7 @@
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1561861282",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "roomscan-pro": [
@@ -319,11 +319,11 @@
         "source": "appstore",
         "app": "RoomScan Pro LiDAR floor plans",
         "rating": 4.28,
-        "count": 2148,
+        "count": 2155,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id1504050801",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "roomstyler-3d-planner": [
@@ -335,7 +335,7 @@
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id992423392",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "sketchup-free": [
@@ -344,7 +344,7 @@
         "rating": 4.0,
         "count": 5,
         "url": "https://sourceforge.net/software/product/SketchUp/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "smartdraw": [
@@ -353,7 +353,7 @@
         "rating": 4.4,
         "count": 28,
         "url": "https://sourceforge.net/software/product/SmartDraw/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "sweet-home-3d": [
@@ -362,7 +362,7 @@
         "rating": 4.2,
         "count": 6,
         "url": "https://sourceforge.net/software/product/Sweet-Home-3D/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "taskrabbit": [
@@ -370,11 +370,11 @@
         "source": "appstore",
         "app": "Taskrabbit - Handyman & more",
         "rating": 4.71,
-        "count": 45749,
+        "count": 45754,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id374165361",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ],
     "thumbtack": [
@@ -383,17 +383,17 @@
         "rating": 1.0,
         "count": 2,
         "url": "https://sourceforge.net/software/product/Thumbtack/",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       },
       {
         "source": "appstore",
         "app": "Thumbtack: Home Service Pros",
         "rating": 4.89,
-        "count": 486106,
+        "count": 487463,
         "price": "Free",
         "country": "us",
         "url": "https://apps.apple.com/us/app/id852703300",
-        "fetched_at": "2026-12-07T20:02Z"
+        "fetched_at": "2026-12-15T02:25Z"
       }
     ]
   }
