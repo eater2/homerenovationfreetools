@@ -566,6 +566,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "generator-size-calculator",
+    "name": "Generator Size Calculator",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Generator size from running and starting watts of home appliances",
+    "desc_pl": "Kalkulator mocy agregatu – waty rozruchowe i robocze urządzeń domowych",
+    "url_en": "https://generator-size-calculator-sigma.vercel.app/",
+    "maintainer_tool": false
+  },
+  {
     "id": "residential-lease-agreement",
     "name": "Residential Lease Agreement",
     "category": "documents",
