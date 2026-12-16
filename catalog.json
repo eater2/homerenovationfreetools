@@ -66,6 +66,16 @@
     "maintainer_tool": true
   },
   {
+    "id": "product-clipper-chrome-extension",
+    "name": "Renovation Product Clipper (Chrome extension)",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Chrome extension in Polish: saves a shop product with its price and photo to your renovation project (free account)",
+    "desc_pl": "Dodatek do Chrome – produkt ze sklepu z ceną i zdjęciem do projektu remontu (darmowe konto)",
+    "url_pl": "https://chromewebstore.google.com/detail/cjgoinldpeaojenfifgpafpamjjhhpld",
+    "maintainer_tool": true
+  },
+  {
     "id": "flooring-calculator",
     "name": "Flooring Calculator",
     "category": "calculators",
@@ -677,6 +687,58 @@
     "maintainer_tool": true
   },
   {
+    "id": "interior-design-contract-polish",
+    "name": "Interior Design Contract (Polish)",
+    "category": "documents",
+    "category_name": "Free Document Generators for Renovation",
+    "desc_en": "Interior design contract (in Polish): stages, payments, licence and design supervision",
+    "desc_pl": "Umowa o projekt wnętrza – etapy, płatności, licencja i nadzór autorski",
+    "url_pl": "https://dokumenty.kalkulatorremontu.pl/umowa-o-projekt-wnetrza",
+    "maintainer_tool": true
+  },
+  {
+    "id": "interior-design-handover-protocol",
+    "name": "Interior Design Handover Protocol",
+    "category": "documents",
+    "category_name": "Free Document Generators for Renovation",
+    "desc_en": "Interior design handover protocol (in Polish): files, remarks and settlement",
+    "desc_pl": "Protokół przekazania projektu wnętrza – pliki, uwagi i rozliczenie",
+    "url_pl": "https://dokumenty.kalkulatorremontu.pl/protokol-przekazania-projektu",
+    "maintainer_tool": true
+  },
+  {
+    "id": "interior-design-change-order",
+    "name": "Interior Design Change Order",
+    "category": "documents",
+    "category_name": "Free Document Generators for Renovation",
+    "desc_en": "Interior design change order (in Polish): scope, price and new deadlines",
+    "desc_pl": "Zlecenie zmian w projekcie wnętrza – zakres, cena i nowe terminy",
+    "url_pl": "https://dokumenty.kalkulatorremontu.pl/zlecenie-zmian-w-projekcie",
+    "maintainer_tool": true
+  },
+  {
+    "id": "power-of-attorney",
+    "name": "Power of Attorney",
+    "category": "documents",
+    "category_name": "Free Document Generators for Renovation",
+    "desc_en": "Power of attorney, e.g. to let someone handle renovation paperwork for you",
+    "desc_pl": "Pełnomocnictwo – np. do załatwienia formalności przy remoncie",
+    "url_en": "https://docs.airenovationcalculator.com/power-of-attorney",
+    "url_pl": "https://dokumenty.kalkulatorremontu.pl/pelnomocnictwo",
+    "maintainer_tool": true
+  },
+  {
+    "id": "sign-your-own-pdf",
+    "name": "Sign Your Own PDF",
+    "category": "documents",
+    "category_name": "Free Document Generators for Renovation",
+    "desc_en": "Sign a PDF you already have in the browser, e.g. a contract with your contractor",
+    "desc_pl": "Podpis własnego PDF w przeglądarce – np. gotowej umowy z ekipą",
+    "url_en": "https://docs.airenovationcalculator.com/sign-pdf",
+    "url_pl": "https://dokumenty.kalkulatorremontu.pl/podpisz-pdf",
+    "maintainer_tool": true
+  },
+  {
     "id": "home-inspection-checklist",
     "name": "Home Inspection Checklist",
     "category": "documents",
@@ -786,6 +848,28 @@
     "desc_pl": "Paleta kolorów ścian",
     "url_en": "https://airenovationcalculator.com/color-palette",
     "url_pl": "https://kalkulatorremontu.pl/paleta-kolorow",
+    "maintainer_tool": true
+  },
+  {
+    "id": "bathroom-planner",
+    "name": "Bathroom Planner",
+    "category": "design",
+    "category_name": "Free Room Design & Visualization Tools",
+    "desc_en": "Bathroom wizard: enter the dimensions, get a layout in 2D and 3D",
+    "desc_pl": "Kreator łazienki – podajesz wymiary, dostajesz układ w 2D i 3D",
+    "url_en": "https://roomplanner.airenovationcalculator.com/?wizard=bathroom",
+    "url_pl": "https://planer.kalkulatorremontu.pl/?kreator=lazienka",
+    "maintainer_tool": true
+  },
+  {
+    "id": "kitchen-planner",
+    "name": "Kitchen Planner",
+    "category": "design",
+    "category_name": "Free Room Design & Visualization Tools",
+    "desc_en": "Kitchen wizard: units and appliances laid out along a wall, in 2D and 3D",
+    "desc_pl": "Kreator kuchni – szafki i sprzęty ułożone wzdłuż ściany, widok 2D i 3D",
+    "url_en": "https://roomplanner.airenovationcalculator.com/?wizard=kitchen",
+    "url_pl": "https://planer.kalkulatorremontu.pl/?kreator=kuchnia",
     "maintainer_tool": true
   },
   {

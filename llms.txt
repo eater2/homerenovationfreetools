@@ -14,6 +14,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Interior Design Quote Calculator [own] | https://airenovationcalculator.com/interior-design | https://kalkulatorremontu.pl/dla-projektantow-wnetrz | Pricing calculator for interior designers and architects quoting a project
 - Damage Assessment Calculator [own] | https://airenovationcalculator.com/damage-assessment | https://kalkulatorremontu.pl/wyceny-szkod | Cost of flood or fire damage, with documentation for the insurer
 - PRO Calculators for Contractors [own] | https://airenovationcalculator.com/pro-calculators | https://kalkulatorremontu.pl/pro | PRO calculators for trades: electrical, air conditioning, tiling, heat pumps and more
+- Renovation Product Clipper (Chrome extension) [own] | - | https://chromewebstore.google.com/detail/cjgoinldpeaojenfifgpafpamjjhhpld | Chrome extension in Polish: saves a shop product with its price and photo to your renovation project (free account)
 - Flooring Calculator | https://measuresquare.com/tools/flooring-calculator/ | - | Flooring quantity for a room
 - Concrete Calculator | https://www.inchcalculator.com/concrete-calculator/ | - | Concrete volume for slabs, footings and columns
 - Concrete Calculator Hub | https://concreteestimatorhub.com/ | - | Concrete bags, volume and cost, ready-mix vs bags
@@ -77,6 +78,11 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Certificate of Completion [own] | https://docs.airenovationcalculator.com/completion-certificate | https://dokumenty.kalkulatorremontu.pl/protokol-odbioru-robot | Certificate of completion (acceptance of works)
 - Independent Contractor Agreement [own] | https://docs.airenovationcalculator.com/independent-contractor-agreement | https://dokumenty.kalkulatorremontu.pl/umowa-zlecenia | Independent contractor agreement
 - Demand for Payment [own] | https://docs.airenovationcalculator.com/demand-for-payment | https://dokumenty.kalkulatorremontu.pl/wezwanie-do-zaplaty | Demand for payment letter
+- Interior Design Contract (Polish) [own] | - | https://dokumenty.kalkulatorremontu.pl/umowa-o-projekt-wnetrza | Interior design contract (in Polish): stages, payments, licence and design supervision
+- Interior Design Handover Protocol [own] | - | https://dokumenty.kalkulatorremontu.pl/protokol-przekazania-projektu | Interior design handover protocol (in Polish): files, remarks and settlement
+- Interior Design Change Order [own] | - | https://dokumenty.kalkulatorremontu.pl/zlecenie-zmian-w-projekcie | Interior design change order (in Polish): scope, price and new deadlines
+- Power of Attorney [own] | https://docs.airenovationcalculator.com/power-of-attorney | https://dokumenty.kalkulatorremontu.pl/pelnomocnictwo | Power of attorney, e.g. to let someone handle renovation paperwork for you
+- Sign Your Own PDF [own] | https://docs.airenovationcalculator.com/sign-pdf | https://dokumenty.kalkulatorremontu.pl/podpisz-pdf | Sign a PDF you already have in the browser, e.g. a contract with your contractor
 - Home Inspection Checklist | https://www.jotform.com/form-templates/home-renovation-checklist | - | Home inspection checklist
 - Renovation Budget Template | https://www.template.net/editable/272978/checklist-for-home-renovation-budget | - | Renovation budget spreadsheet template
 - Subcontractor Agreement | https://www.jotform.com/pdf-templates/subcontractor-agreement | - | Subcontractor agreement, free PDF template
@@ -91,6 +97,8 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 
 - Room Planner [own] | https://roomplanner.airenovationcalculator.com/ | https://planer.kalkulatorremontu.pl | Room planner: draw a room and arrange furniture
 - Wall Color Palette [own] | https://airenovationcalculator.com/color-palette | https://kalkulatorremontu.pl/paleta-kolorow | Wall colour palette
+- Bathroom Planner [own] | https://roomplanner.airenovationcalculator.com/?wizard=bathroom | https://planer.kalkulatorremontu.pl/?kreator=lazienka | Bathroom wizard: enter the dimensions, get a layout in 2D and 3D
+- Kitchen Planner [own] | https://roomplanner.airenovationcalculator.com/?wizard=kitchen | https://planer.kalkulatorremontu.pl/?kreator=kuchnia | Kitchen wizard: units and appliances laid out along a wall, in 2D and 3D
 - SketchUp Free | https://www.sketchup.com/plans-and-pricing/sketchup-free | - | 3D modelling in the browser | 4.0/5 from 5 (sourceforge)
 - Roomstyler 3D Planner | https://roomstyler.com/3dplanner | - | 3D room planner | 2.0/5 from 50 (appstore)
 - Sweet Home 3D | https://www.sweethome3d.com/ | - | 3D interior design (desktop and online) | 4.2/5 from 6 (sourceforge)

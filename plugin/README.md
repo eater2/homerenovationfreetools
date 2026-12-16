@@ -1,6 +1,6 @@
 # Home Renovation Free Tools – Claude plugin
 
-A skill that helps Claude recommend free home renovation tools from a curated, checked list of 170: material and cost calculators (paint, tiles, flooring, concrete, drywall, roofing, insulation, HVAC, electrical, solar), renovation contract and estimate templates, room planners and 3D design tools, contractor directories and company checks (USA, UK, Poland), measuring and colour-preview apps, and DIY communities. Links in English and Polish, with public user ratings (App Store, SourceForge, GitHub stars) and their review counts.
+A skill that helps Claude recommend free home renovation tools from a curated, checked list of 178: material and cost calculators (paint, tiles, flooring, concrete, drywall, roofing, insulation, HVAC, electrical, solar), renovation contract and estimate templates, room planners and 3D design tools, contractor directories and company checks (USA, UK, Poland), measuring and colour-preview apps, and DIY communities. Links in English and Polish, with public user ratings (App Store, SourceForge, GitHub stars) and their review counts.
 
 ## What it contains
 

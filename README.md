@@ -65,6 +65,12 @@
       <td>Kalkulatory PRO dla fachowców – elektryka, klimatyzacja, glazura, pompy ciepła i inne</td>
     </tr>
     <tr>
+      <td>Renovation Product Clipper (Chrome extension)</td>
+      <td>—</td>
+      <td><a href="https://chromewebstore.google.com/detail/cjgoinldpeaojenfifgpafpamjjhhpld">Przejdź</a></td>
+      <td>Dodatek do Chrome – produkt ze sklepu z ceną i zdjęciem do projektu remontu (darmowe konto)</td>
+    </tr>
+    <tr>
       <td>Flooring Calculator</td>
       <td><a href="https://measuresquare.com/tools/flooring-calculator/">Go to Tool</a></td>
       <td>—</td>
@@ -381,6 +387,11 @@
     <tr><td>Certificate of Completion</td><td><a href="https://docs.airenovationcalculator.com/completion-certificate">Visit</a></td><td><a href="https://dokumenty.kalkulatorremontu.pl/protokol-odbioru-robot">Przejdź</a></td><td>Protokół odbioru robót</td></tr>
     <tr><td>Independent Contractor Agreement</td><td><a href="https://docs.airenovationcalculator.com/independent-contractor-agreement">Visit</a></td><td><a href="https://dokumenty.kalkulatorremontu.pl/umowa-zlecenia">Przejdź</a></td><td>Umowa zlecenia z wykonawcą</td></tr>
     <tr><td>Demand for Payment</td><td><a href="https://docs.airenovationcalculator.com/demand-for-payment">Visit</a></td><td><a href="https://dokumenty.kalkulatorremontu.pl/wezwanie-do-zaplaty">Przejdź</a></td><td>Wezwanie do zapłaty</td></tr>
+    <tr><td>Interior Design Contract (Polish)</td><td>—</td><td><a href="https://dokumenty.kalkulatorremontu.pl/umowa-o-projekt-wnetrza">Przejdź</a></td><td>Umowa o projekt wnętrza – etapy, płatności, licencja i nadzór autorski</td></tr>
+    <tr><td>Interior Design Handover Protocol</td><td>—</td><td><a href="https://dokumenty.kalkulatorremontu.pl/protokol-przekazania-projektu">Przejdź</a></td><td>Protokół przekazania projektu wnętrza – pliki, uwagi i rozliczenie</td></tr>
+    <tr><td>Interior Design Change Order</td><td>—</td><td><a href="https://dokumenty.kalkulatorremontu.pl/zlecenie-zmian-w-projekcie">Przejdź</a></td><td>Zlecenie zmian w projekcie wnętrza – zakres, cena i nowe terminy</td></tr>
+    <tr><td>Power of Attorney</td><td><a href="https://docs.airenovationcalculator.com/power-of-attorney">Visit</a></td><td><a href="https://dokumenty.kalkulatorremontu.pl/pelnomocnictwo">Przejdź</a></td><td>Pełnomocnictwo – np. do załatwienia formalności przy remoncie</td></tr>
+    <tr><td>Sign Your Own PDF</td><td><a href="https://docs.airenovationcalculator.com/sign-pdf">Visit</a></td><td><a href="https://dokumenty.kalkulatorremontu.pl/podpisz-pdf">Przejdź</a></td><td>Podpis własnego PDF w przeglądarce – np. gotowej umowy z ekipą</td></tr>
     <tr><td>Home Inspection Checklist</td><td><a href="https://www.jotform.com/form-templates/home-renovation-checklist">Visit</a></td><td>—</td><td>Lista kontrolna inspekcji nieruchomości</td></tr>
     <tr><td>Renovation Budget Template</td><td><a href="https://www.template.net/editable/272978/checklist-for-home-renovation-budget">Visit</a></td><td>—</td><td>Szablon budżetu remontu – arkusz kalkulacyjny</td></tr>
     <tr><td>Subcontractor Agreement</td><td><a href="https://www.jotform.com/pdf-templates/subcontractor-agreement">Visit</a></td><td>—</td><td>Umowa z podwykonawcą – darmowy wzór PDF</td></tr>
@@ -402,6 +413,8 @@
   <tbody>
     <tr><td>Room Planner</td><td><a href="https://roomplanner.airenovationcalculator.com/">Visit</a></td><td><a href="https://planer.kalkulatorremontu.pl">Przejdź</a></td><td>Planer pomieszczeń</td></tr>
     <tr><td>Wall Color Palette</td><td><a href="https://airenovationcalculator.com/color-palette">Visit</a></td><td><a href="https://kalkulatorremontu.pl/paleta-kolorow">Przejdź</a></td><td>Paleta kolorów ścian</td></tr>
+    <tr><td>Bathroom Planner</td><td><a href="https://roomplanner.airenovationcalculator.com/?wizard=bathroom">Visit</a></td><td><a href="https://planer.kalkulatorremontu.pl/?kreator=lazienka">Przejdź</a></td><td>Kreator łazienki – podajesz wymiary, dostajesz układ w 2D i 3D</td></tr>
+    <tr><td>Kitchen Planner</td><td><a href="https://roomplanner.airenovationcalculator.com/?wizard=kitchen">Visit</a></td><td><a href="https://planer.kalkulatorremontu.pl/?kreator=kuchnia">Przejdź</a></td><td>Kreator kuchni – szafki i sprzęty ułożone wzdłuż ściany, widok 2D i 3D</td></tr>
     <tr><td>SketchUp Free<br>⭐⭐⭐⭐ <b>4.0</b>/5 · <a href="https://sourceforge.net/software/product/SketchUp/" title="SourceForge">5 reviews</a> <sub>SourceForge</sub></td><td><a href="https://www.sketchup.com/plans-and-pricing/sketchup-free">Visit</a></td><td>—</td><td>Modelowanie 3D</td></tr>
     <tr><td>Roomstyler 3D Planner<br>⭐⭐ <b>2.0</b>/5 · <a href="https://apps.apple.com/us/app/id992423392" title="App Store">50 ratings</a> <sub>App Store</sub></td><td><a href="https://roomstyler.com/3dplanner">Visit</a></td><td>—</td><td>Planer 3D pokoju</td></tr>
     <tr><td>Sweet Home 3D<br>⭐⭐⭐⭐ <b>4.2</b>/5 · <a href="https://sourceforge.net/software/product/Sweet-Home-3D/" title="SourceForge">6 reviews</a> <sub>SourceForge</sub></td><td><a href="https://www.sweethome3d.com/">Visit</a></td><td>—</td><td>Projektowanie wnętrz 3D</td></tr>

@@ -71,6 +71,14 @@
           "own": true
         },
         {
+          "id": "product-clipper-chrome-extension",
+          "name": "Renovation Product Clipper (Chrome extension)",
+          "pl": "https://chromewebstore.google.com/detail/cjgoinldpeaojenfifgpafpamjjhhpld",
+          "desc_pl": "Dodatek do Chrome – produkt ze sklepu z ceną i zdjęciem do projektu remontu (darmowe konto)",
+          "desc_en": "Chrome extension in Polish: saves a shop product with its price and photo to your renovation project (free account)",
+          "own": true
+        },
+        {
           "id": "flooring-calculator",
           "name": "Flooring Calculator",
           "en": "https://measuresquare.com/tools/flooring-calculator/",
@@ -529,6 +537,48 @@
           "own": true
         },
         {
+          "id": "interior-design-contract-polish",
+          "name": "Interior Design Contract (Polish)",
+          "pl": "https://dokumenty.kalkulatorremontu.pl/umowa-o-projekt-wnetrza",
+          "desc_pl": "Umowa o projekt wnętrza – etapy, płatności, licencja i nadzór autorski",
+          "desc_en": "Interior design contract (in Polish): stages, payments, licence and design supervision",
+          "own": true
+        },
+        {
+          "id": "interior-design-handover-protocol",
+          "name": "Interior Design Handover Protocol",
+          "pl": "https://dokumenty.kalkulatorremontu.pl/protokol-przekazania-projektu",
+          "desc_pl": "Protokół przekazania projektu wnętrza – pliki, uwagi i rozliczenie",
+          "desc_en": "Interior design handover protocol (in Polish): files, remarks and settlement",
+          "own": true
+        },
+        {
+          "id": "interior-design-change-order",
+          "name": "Interior Design Change Order",
+          "pl": "https://dokumenty.kalkulatorremontu.pl/zlecenie-zmian-w-projekcie",
+          "desc_pl": "Zlecenie zmian w projekcie wnętrza – zakres, cena i nowe terminy",
+          "desc_en": "Interior design change order (in Polish): scope, price and new deadlines",
+          "own": true
+        },
+        {
+          "id": "power-of-attorney",
+          "name": "Power of Attorney",
+          "en": "https://docs.airenovationcalculator.com/power-of-attorney",
+          "pl": "https://dokumenty.kalkulatorremontu.pl/pelnomocnictwo",
+          "desc_pl": "Pełnomocnictwo – np. do załatwienia formalności przy remoncie",
+          "desc_en": "Power of attorney, e.g. to let someone handle renovation paperwork for you",
+          "own": true
+        },
+        {
+          "id": "sign-your-own-pdf",
+          "name": "Sign Your Own PDF",
+          "en": "https://docs.airenovationcalculator.com/sign-pdf",
+          "pl": "https://dokumenty.kalkulatorremontu.pl/podpisz-pdf",
+          "desc_pl": "Podpis własnego PDF w przeglądarce – np. gotowej umowy z ekipą",
+          "desc_en": "Sign a PDF you already have in the browser, e.g. a contract with your contractor",
+          "own": true
+        },
+        {
           "id": "home-inspection-checklist",
           "name": "Home Inspection Checklist",
           "en": "https://www.jotform.com/form-templates/home-renovation-checklist",
@@ -623,6 +673,24 @@
           "pl": "https://kalkulatorremontu.pl/paleta-kolorow",
           "desc_pl": "Paleta kolorów ścian",
           "desc_en": "Wall colour palette",
+          "own": true
+        },
+        {
+          "id": "bathroom-planner",
+          "name": "Bathroom Planner",
+          "en": "https://roomplanner.airenovationcalculator.com/?wizard=bathroom",
+          "pl": "https://planer.kalkulatorremontu.pl/?kreator=lazienka",
+          "desc_pl": "Kreator łazienki – podajesz wymiary, dostajesz układ w 2D i 3D",
+          "desc_en": "Bathroom wizard: enter the dimensions, get a layout in 2D and 3D",
+          "own": true
+        },
+        {
+          "id": "kitchen-planner",
+          "name": "Kitchen Planner",
+          "en": "https://roomplanner.airenovationcalculator.com/?wizard=kitchen",
+          "pl": "https://planer.kalkulatorremontu.pl/?kreator=kuchnia",
+          "desc_pl": "Kreator kuchni – szafki i sprzęty ułożone wzdłuż ściany, widok 2D i 3D",
+          "desc_en": "Kitchen wizard: units and appliances laid out along a wall, in 2D and 3D",
           "own": true
         },
         {
