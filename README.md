@@ -83,6 +83,12 @@
       <td>Kalkulator betonu – liczba worków, objętość i koszt</td>
     </tr>
     <tr>
+      <td>Concrete Calculator (Bags, Cost &amp; Order Script)</td>
+      <td><a href="https://concrete-calculator-henna.vercel.app/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Kalkulator betonu – objętość, worki 40/60/80 lb, koszt i gotowy skrypt zamówienia</td>
+    </tr>
+    <tr>
       <td>Drywall Calculator</td>
       <td><a href="https://www.omnicalculator.com/construction/drywall">Go to Tool</a></td>
       <td>—</td>
