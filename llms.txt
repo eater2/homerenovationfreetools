@@ -17,6 +17,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Flooring Calculator | https://measuresquare.com/tools/flooring-calculator/ | - | Flooring quantity for a room
 - Concrete Calculator | https://www.inchcalculator.com/concrete-calculator/ | - | Concrete volume for slabs, footings and columns
 - Concrete Calculator Hub | https://concreteestimatorhub.com/ | - | Concrete bags, volume and cost, ready-mix vs bags
+- Concrete Calculator (Bags, Cost & Order Script) | https://concrete-calculator-henna.vercel.app/ | - | Slab volume in cubic yards/meters, 40/60/80 lb bag counts, material cost and a copyable supplier order script; imperial and metric, no signup
 - Drywall Calculator | https://www.omnicalculator.com/construction/drywall | - | Drywall sheets for walls and ceilings
 - Stud Calculator | https://dashcalculator.com/calculators/stud | - | Wall stud count and positions at 16" or 24" on centre
 - Insulation Calculator | https://www.omnicalculator.com/construction/insulation | - | Insulation quantity for walls, attics and floors
