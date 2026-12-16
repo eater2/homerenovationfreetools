@@ -26,7 +26,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Fence Post Concrete Calculator | https://woodfencecalc.com/fence-post-concrete-calculator/ | - | Concrete volume and bag count for fence post holes, accounting for the space taken up by each post
 - Wallpaper Calculator | https://www.omnicalculator.com/construction/wallpaper | - | Wallpaper rolls for a room
 - Baseboard Calculator | https://miniwebtool.com/baseboard-trim-calculator/ | - | Baseboard trim length and pieces
-- Crown Molding Calculator | https://www.blocklayer.com/crown-molding.aspx | - | Crown molding length and pieces
+- Crown Molding Calculator | https://www.blocklayer.com/crown-molding | - | Miter and bevel angles for cutting crown molding
 - Stair Calculator | https://www.calculator.net/stair-calculator.html | - | Stair rise, run, number of steps and stringer length
 - Window Replacement Cost Calculator | https://www.homewyse.com/services/cost_to_install_replacement_windows.html | - | Window replacement cost: materials and installation
 - Exterior Door Installation Cost Calculator | https://www.homewyse.com/services/cost_to_install_exterior_door.html | - | Exterior door installation cost

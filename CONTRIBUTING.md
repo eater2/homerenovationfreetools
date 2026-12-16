@@ -10,8 +10,10 @@ A tool is added only if **all** of these are true:
 2. **Free to use** – the core feature works without payment. A free account is acceptable, a paywall or a trial is not.
 3. **Direct link to the tool** – link the page where the tool actually is, not a generic home page or a hub of unrelated calculators.
 4. **Working, clean link** – HTTPS, no affiliate or tracking parameters, no redirects to other products.
-5. **Not a duplicate** – if a very similar tool is already listed, explain in the PR why yours is better.
-6. **One tool per pull request.**
+5. **Not a duplicate** – the list keeps one tool per job. If a similar tool is already listed, yours has to do something it does not; explain what in the PR.
+6. **Not a direct competitor of the maintainer's own tools** – this list is run by the author of airenovationcalculator.com / kalkulatorremontu.pl, so new paint, tile and renovation cost calculators, contractor quoting tools, room planners, wall colour tools, rental and renovation document generators and contractor directories are not accepted. This also applies to sites whose main product is one of these.
+7. **A working tool** – something the visitor can use on the page, not an article or a landing page for another service.
+8. **One tool per pull request.**
 
 ## Where to add it
 
@@ -36,7 +38,7 @@ The README is generated. **Edit `data/tools.json`**, not `README.md`.
 - `en` / `pl` – link to the English / Polish version; leave a key out when there is none. App store links go in `en` as a list: `[{"label": "Android", "url": "…"}, {"label": "iOS", "url": "…"}]`.
 - `desc_en` and `desc_pl` – one short sentence each on what the tool does (community entries need only `desc_en`).
 
-Then run `python scripts/build.py` (Python 3, no packages needed) and commit `data/tools.json` together with the regenerated `README.md`, `catalog.json` and `llms.txt`.
+Then run `python scripts/build.py` (Python 3, no packages needed) and commit `data/tools.json` together with the regenerated `README.md`, `catalog.json`, `llms.txt` and the pages in `site/`. CI fails when any generated file is missing from the commit.
 
 ## Ratings
 
@@ -46,4 +48,4 @@ User ratings under a tool's name (SourceForge reviews, App Store ratings, GitHub
 
 ## 🇵🇱 Po polsku (w skrócie)
 
-Dodajemy tylko darmowe narzędzia związane z remontem, z bezpośrednim i działającym linkiem (bez parametrów afiliacyjnych) – jedno narzędzie na jeden PR. README jest generowane: dopisz narzędzie w `data/tools.json` (**poniżej** narzędzi z airenovationcalculator.com / kalkulatorremontu.pl, obok podobnych), z opisem `desc_pl` i `desc_en`, a potem uruchom `python scripts/build.py` i dołącz wygenerowane pliki.
+Dodajemy tylko darmowe narzędzia związane z remontem, z bezpośrednim i działającym linkiem (bez parametrów afiliacyjnych) – jedno narzędzie na jeden PR. Nie przyjmujemy duplikatów ani bezpośredniej konkurencji dla narzędzi autora listy (kalkulatory farby, płytek i kosztów remontu, wyceny dla wykonawców, planery pomieszczeń, dobór kolorów ścian, generatory dokumentów, katalogi firm). README jest generowane: dopisz narzędzie w `data/tools.json` (**poniżej** narzędzi z airenovationcalculator.com / kalkulatorremontu.pl, obok podobnych), z opisem `desc_pl` i `desc_en`, a potem uruchom `python scripts/build.py` i dołącz wygenerowane pliki.

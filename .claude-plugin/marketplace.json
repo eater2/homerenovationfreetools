@@ -8,7 +8,7 @@
       "source": "./plugin",
       "displayName": "Home Renovation Free Tools",
       "description": "Recommend free renovation calculators, contract templates, room planners, contractor directories and DIY apps (English and Polish) from a curated, checked list with user ratings.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "category": "productivity",
       "tags": ["renovation", "diy", "calculator"],
       "homepage": "https://github.com/eater2/homerenovationfreetools"

@@ -138,9 +138,9 @@
     </tr>
     <tr>
       <td>Crown Molding Calculator</td>
-      <td><a href="https://www.blocklayer.com/crown-molding.aspx">Go to Tool</a></td>
+      <td><a href="https://www.blocklayer.com/crown-molding">Go to Tool</a></td>
       <td>—</td>
-      <td>Kalkulator sztukaterii sufitowej</td>
+      <td>Kąty cięcia listew sufitowych (ukos i pochylenie piły)</td>
     </tr>
     <tr>
       <td>Stair Calculator</td>

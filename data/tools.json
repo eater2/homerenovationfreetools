@@ -157,9 +157,9 @@
         {
           "id": "crown-molding-calculator",
           "name": "Crown Molding Calculator",
-          "en": "https://www.blocklayer.com/crown-molding.aspx",
-          "desc_pl": "Kalkulator sztukaterii sufitowej",
-          "desc_en": "Crown molding length and pieces"
+          "en": "https://www.blocklayer.com/crown-molding",
+          "desc_pl": "Kąty cięcia listew sufitowych (ukos i pochylenie piły)",
+          "desc_en": "Miter and bevel angles for cutting crown molding"
         },
         {
           "id": "stair-calculator",

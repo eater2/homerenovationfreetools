@@ -16,5 +16,5 @@ Full guide: `CONTRIBUTING.md`.
 
 1. Edit only `data/tools.json` (tools) and `data/rating-ids.json` (where to find a tool's ratings).
 2. Each tool needs `id` (unique, kebab-case), `name`, at least one link, `desc_en` and, in tables, `desc_pl`.
-3. Run `python scripts/build.py` and commit the data change with the regenerated `README.md`, `catalog.json` and `llms.txt`.
+3. Run `python scripts/build.py` and commit the data change with the regenerated `README.md`, `catalog.json`, `llms.txt` and `site/`.
 4. Do not hand-edit generated files. `data/ratings.json` is written by `python scripts/fetch_ratings.py` (weekly in CI).

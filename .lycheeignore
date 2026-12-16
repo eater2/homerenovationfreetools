@@ -8,5 +8,8 @@
 # Server sends the wrong intermediate TLS certificate; browsers fetch the right one, lychee cannot
 ^https://czystepowietrze\.gov\.pl/
 
+# Bot protection answers 406 to automated requests (works in a browser, checked 2026-12-16)
+^https://www\.smartsheet\.com/
+
 # Drops connections from datacenter IPs (GitHub runners time out); fine from a browser
 ^https://www\.blocklayer\.com/

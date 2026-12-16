@@ -6,7 +6,7 @@ import { readFile } from "node:fs/promises";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 
-export const VERSION = "1.0.0";
+export const VERSION = "1.0.1";
 const RAW = "https://raw.githubusercontent.com/eater2/homerenovationfreetools/main/catalog.json";
 const BUNDLED = new URL("../catalog.json", import.meta.url);
 
