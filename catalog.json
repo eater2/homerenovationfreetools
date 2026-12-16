@@ -156,6 +156,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "fence-post-concrete-calculator",
+    "name": "Fence Post Concrete Calculator",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Concrete volume and bag count for fence post holes, accounting for the space taken up by each post",
+    "desc_pl": "Oblicza objętość betonu i liczbę worków do osadzenia słupków ogrodzeniowych",
+    "url_en": "https://woodfencecalc.com/fence-post-concrete-calculator/",
+    "maintainer_tool": false
+  },
+  {
     "id": "wallpaper-calculator",
     "name": "Wallpaper Calculator",
     "category": "calculators",

@@ -134,6 +134,13 @@
           "desc_en": "Posts, rails and pickets for a fence"
         },
         {
+          "id": "fence-post-concrete-calculator",
+          "name": "Fence Post Concrete Calculator",
+          "en": "https://woodfencecalc.com/fence-post-concrete-calculator/",
+          "desc_pl": "Oblicza objętość betonu i liczbę worków do osadzenia słupków ogrodzeniowych",
+          "desc_en": "Concrete volume and bag count for fence post holes, accounting for the space taken up by each post"
+        },
+        {
           "id": "wallpaper-calculator",
           "name": "Wallpaper Calculator",
           "en": "https://www.omnicalculator.com/construction/wallpaper",

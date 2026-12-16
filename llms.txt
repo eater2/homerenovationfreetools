@@ -23,6 +23,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Roofing Calculator | https://www.calculator.net/roofing-calculator.html | - | Roofing material quantity (squares, shingles)
 - Decking Calculator | https://www.omnicalculator.com/construction/decking | - | Deck boards, joists and fasteners for a deck
 - Fencing Calculator | https://www.omnicalculator.com/construction/fence | - | Posts, rails and pickets for a fence
+- Fence Post Concrete Calculator | https://woodfencecalc.com/fence-post-concrete-calculator/ | - | Concrete volume and bag count for fence post holes, accounting for the space taken up by each post
 - Wallpaper Calculator | https://www.omnicalculator.com/construction/wallpaper | - | Wallpaper rolls for a room
 - Baseboard Calculator | https://miniwebtool.com/baseboard-trim-calculator/ | - | Baseboard trim length and pieces
 - Crown Molding Calculator | https://www.blocklayer.com/crown-molding.aspx | - | Crown molding length and pieces
