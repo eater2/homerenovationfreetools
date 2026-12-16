@@ -420,6 +420,13 @@
           "en": "https://homes.rewiringamerica.org/calculator",
           "desc_pl": "Kalkulator dopłat i oszczędności na pompy ciepła, PV i izolację (USA)",
           "desc_en": "Rebates and savings for heat pumps, solar and insulation (USA)"
+        },
+        {
+          "id": "generator-size-calculator",
+          "name": "Generator Size Calculator",
+          "en": "https://generator-size-calculator-sigma.vercel.app/",
+          "desc_pl": "Kalkulator mocy agregatu – waty rozruchowe i robocze urządzeń domowych",
+          "desc_en": "Generator size from running and starting watts of home appliances"
         }
       ],
       "hr_after": true
