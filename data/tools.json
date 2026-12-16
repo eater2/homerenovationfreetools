@@ -92,6 +92,13 @@
           "desc_en": "Concrete bags, volume and cost, ready-mix vs bags"
         },
         {
+          "id": "concrete-calculator-bags-cost",
+          "name": "Concrete Calculator (Bags, Cost & Order Script)",
+          "en": "https://concrete-calculator-henna.vercel.app/",
+          "desc_pl": "Kalkulator betonu – objętość, worki 40/60/80 lb, koszt i gotowy skrypt zamówienia",
+          "desc_en": "Slab volume in cubic yards/meters, 40/60/80 lb bag counts, material cost and a copyable supplier order script; imperial and metric, no signup"
+        },
+        {
           "id": "drywall-calculator",
           "name": "Drywall Calculator",
           "en": "https://www.omnicalculator.com/construction/drywall",
