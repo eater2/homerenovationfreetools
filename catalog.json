@@ -96,6 +96,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "concrete-calculator-bags-cost",
+    "name": "Concrete Calculator (Bags, Cost & Order Script)",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Slab volume in cubic yards/meters, 40/60/80 lb bag counts, material cost and a copyable supplier order script; imperial and metric, no signup",
+    "desc_pl": "Kalkulator betonu – objętość, worki 40/60/80 lb, koszt i gotowy skrypt zamówienia",
+    "url_en": "https://concrete-calculator-henna.vercel.app/",
+    "maintainer_tool": false
+  },
+  {
     "id": "drywall-calculator",
     "name": "Drywall Calculator",
     "category": "calculators",
