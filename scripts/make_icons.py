@@ -44,7 +44,7 @@ def og_image():
     im.paste(ic := icon(220), (80, 110), ic)
     d.text((340, 120), "Home Renovation", font=font(76), fill=DARK)
     d.text((340, 205), "Free Tools & Calculators", font=font(76), fill=BLUE)
-    d.text((80, 390), "170 free tools: paint, tile, flooring and concrete calculators,", font=font(36, False), fill=(51, 65, 85))
+    d.text((80, 390), "179 free tools: paint, tile, flooring and concrete calculators,", font=font(36, False), fill=(51, 65, 85))
     d.text((80, 440), "room planners, contract templates, contractor directories", font=font(36, False), fill=(51, 65, 85))
     d.text((80, 540), "English + Polish  ·  user ratings  ·  MCP server & Claude skill", font=font(32), fill=BLUE)
     return im

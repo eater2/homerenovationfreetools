@@ -2,7 +2,7 @@
   "name": "home-renovation-free-tools",
   "version": "1.0.1",
   "mcpName": "io.github.eater2/home-renovation-free-tools",
-  "description": "MCP server: search 178 free home renovation calculators, contract templates, room planners, contractor directories and DIY apps (English and Polish), with user ratings.",
+  "description": "MCP server: search 179 free home renovation calculators, contract templates, room planners, contractor directories and DIY apps (English and Polish), with user ratings.",
   "type": "module",
   "bin": {
     "home-renovation-free-tools": "mcp/server.mjs"

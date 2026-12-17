@@ -561,6 +561,14 @@
           "own": true
         },
         {
+          "id": "interior-design-copyright-transfer",
+          "name": "Interior Design Copyright Transfer",
+          "pl": "https://dokumenty.kalkulatorremontu.pl/przeniesienie-praw-autorskich",
+          "desc_pl": "Przeniesienie praw autorskich do projektu wnętrza – wzór do podpisu odręcznego",
+          "desc_en": "Copyright transfer agreement for an interior design (in Polish), to print and sign by hand",
+          "own": true
+        },
+        {
           "id": "power-of-attorney",
           "name": "Power of Attorney",
           "en": "https://docs.airenovationcalculator.com/power-of-attorney",

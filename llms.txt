@@ -81,6 +81,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Interior Design Contract (Polish) [own] | - | https://dokumenty.kalkulatorremontu.pl/umowa-o-projekt-wnetrza | Interior design contract (in Polish): stages, payments, licence and design supervision
 - Interior Design Handover Protocol [own] | - | https://dokumenty.kalkulatorremontu.pl/protokol-przekazania-projektu | Interior design handover protocol (in Polish): files, remarks and settlement
 - Interior Design Change Order [own] | - | https://dokumenty.kalkulatorremontu.pl/zlecenie-zmian-w-projekcie | Interior design change order (in Polish): scope, price and new deadlines
+- Interior Design Copyright Transfer [own] | - | https://dokumenty.kalkulatorremontu.pl/przeniesienie-praw-autorskich | Copyright transfer agreement for an interior design (in Polish), to print and sign by hand
 - Power of Attorney [own] | https://docs.airenovationcalculator.com/power-of-attorney | https://dokumenty.kalkulatorremontu.pl/pelnomocnictwo | Power of attorney, e.g. to let someone handle renovation paperwork for you
 - Sign Your Own PDF [own] | https://docs.airenovationcalculator.com/sign-pdf | https://dokumenty.kalkulatorremontu.pl/podpisz-pdf | Sign a PDF you already have in the browser, e.g. a contract with your contractor
 - Home Inspection Checklist | https://www.jotform.com/form-templates/home-renovation-checklist | - | Home inspection checklist

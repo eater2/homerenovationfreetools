@@ -1,7 +1,7 @@
 name: Release
 
 # On a version tag (v1.0.0 ...): publish the npm package, the MCP Registry entry and a GitHub release
-# with the skill ZIP and the catalog, signed with Sigstore build provenance, and rescan the Smithery listing.
+# with the skill ZIP and the catalog, signed with Sigstore build provenance.
 # Bump the version in package.json, server.json (twice), .claude-plugin/*.json and mcp/core.mjs first;
 # python scripts/build.py checks they match.
 on:
@@ -83,14 +83,3 @@ jobs:
           if ./mcp-publisher publish > publish.log 2>&1; then cat publish.log
           elif grep -qi "cannot publish duplicate\|already exists" publish.log; then cat publish.log; echo "version already in the registry"
           else cat publish.log; exit 1; fi
-
-      - name: Rescan on Smithery (when the SMITHERY_API_KEY secret is set)
-        # Smithery keeps the tool list from its last scan of the remote endpoint; republish so the listing matches this release.
-        # The CLI only updates an existing server: create it once on smithery.ai (Publish, remote URL, namespace eater2), else 403.
-        env:
-          SMITHERY_API_KEY: ${{ secrets.SMITHERY_API_KEY }}
-        run: |
-          if [ -z "$SMITHERY_API_KEY" ]; then echo "SMITHERY_API_KEY not set, skipping"; exit 0; fi
-          sleep 60  # give Vercel time to deploy this commit
-          npx -y @smithery/cli@4 mcp publish https://home-renovation-free-tools.vercel.app/mcp -n eater2/home-renovation-free-tools \
-            || echo "::warning::Smithery publish failed"
