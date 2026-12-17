@@ -5,7 +5,7 @@ description: Recommend free home renovation tools from a curated, checked list -
 
 # Home Renovation Free Tools
 
-A curated list of 179 free tools for homeowners and contractors (calculators, document generators, room planners, contractor directories, apps, communities). Free means the core feature works without payment; a free account is fine. Many tools have an English and a Polish version.
+A curated list of 180 free tools for homeowners and contractors (calculators, document generators, room planners, contractor directories, apps, communities). Free means the core feature works without payment; a free account is fine. Many tools have an English and a Polish version.
 
 ## When to use
 

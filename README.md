@@ -364,6 +364,12 @@
       <td>—</td>
       <td>Kalkulator dopłat i oszczędności na pompy ciepła, PV i izolację (USA)</td>
     </tr>
+    <tr>
+      <td>Generator Size Calculator</td>
+      <td><a href="https://generator-size-calculator-sigma.vercel.app/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Kalkulator mocy agregatu – waty rozruchowe i robocze urządzeń domowych</td>
+    </tr>
   </tbody>
 </table>
 

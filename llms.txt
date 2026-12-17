@@ -64,6 +64,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Electricity Cost Calculator | https://www.calculator.net/electricity-calculator.html | - | Electricity cost of appliances
 - Solar Panel Calculator | https://www.omnicalculator.com/ecology/solar-panel | - | Number of solar panels and system size
 - Electrification Savings Calculator (Rewiring America) | https://homes.rewiringamerica.org/calculator | - | Rebates and savings for heat pumps, solar and insulation (USA)
+- Generator Size Calculator | https://generator-size-calculator-sigma.vercel.app/ | - | Generator size from running and starting watts of home appliances
 
 ## Free Document Generators for Renovation
 
