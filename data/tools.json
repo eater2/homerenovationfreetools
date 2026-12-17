@@ -39,8 +39,8 @@
           "name": "Renovation Cost Estimator (AI)",
           "en": "https://airenovationcalculator.com/renovation-work",
           "pl": "https://kalkulatorremontu.pl/remont-kompleksowy",
-          "desc_pl": "Kalkulator remontu kompleksowego – kosztorys AI z robocizną, materiałami i transportem",
-          "desc_en": "AI estimate of a complete renovation: labour, materials and transport",
+          "desc_pl": "Kalkulator remontu kompleksowego – kosztorys AI z robocizną, materiałami i transportem (pierwsza analiza AI za darmo, pełna wycena w PRO)",
+          "desc_en": "AI estimate of a complete renovation: labour, materials and transport (first AI analysis free, full prices in PRO)",
           "own": true
         },
         {
@@ -48,8 +48,8 @@
           "name": "Interior Design Quote Calculator",
           "en": "https://airenovationcalculator.com/interior-design",
           "pl": "https://kalkulatorremontu.pl/dla-projektantow-wnetrz",
-          "desc_pl": "Kalkulator wyceny projektu dla projektantów wnętrz i architektów",
-          "desc_en": "Pricing calculator for interior designers and architects quoting a project",
+          "desc_pl": "Kalkulator wyceny projektu dla projektantów wnętrz i architektów (pierwsza analiza AI za darmo, pełna wycena w PRO)",
+          "desc_en": "Pricing calculator for interior designers and architects quoting a project (first AI analysis free, full prices in PRO; designer template in Polish)",
           "own": true
         },
         {
@@ -57,8 +57,8 @@
           "name": "Damage Assessment Calculator",
           "en": "https://airenovationcalculator.com/damage-assessment",
           "pl": "https://kalkulatorremontu.pl/wyceny-szkod",
-          "desc_pl": "Wycena szkód po zalaniu lub pożarze – dokumentacja dla ubezpieczyciela",
-          "desc_en": "Cost of flood or fire damage, with documentation for the insurer",
+          "desc_pl": "Wycena szkód po zalaniu lub pożarze – dokumentacja dla ubezpieczyciela (pierwsza analiza AI za darmo, pełna wycena w PRO)",
+          "desc_en": "Cost of flood or fire damage, with documentation for the insurer (first AI analysis free, full prices in PRO; damage template in Polish)",
           "own": true
         },
         {
@@ -66,8 +66,8 @@
           "name": "PRO Calculators for Contractors",
           "en": "https://airenovationcalculator.com/pro-calculators",
           "pl": "https://kalkulatorremontu.pl/pro",
-          "desc_pl": "Kalkulatory PRO dla fachowców – elektryka, klimatyzacja, glazura, pompy ciepła i inne",
-          "desc_en": "PRO calculators for trades: electrical, air conditioning, tiling, heat pumps and more",
+          "desc_pl": "Kalkulatory PRO dla fachowców – elektryka, klimatyzacja, glazura, pompy ciepła i inne (PRO przez 30 dni za darmo dla nowych kont firmowych)",
+          "desc_en": "PRO calculators for trades: electrical, air conditioning, tiling, heat pumps and more (PRO free for 30 days for new company accounts; trade templates in Polish)",
           "own": true
         },
         {

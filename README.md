@@ -44,25 +44,25 @@
       <td>Renovation Cost Estimator (AI)</td>
       <td><a href="https://airenovationcalculator.com/renovation-work">Go to Tool</a></td>
       <td><a href="https://kalkulatorremontu.pl/remont-kompleksowy">Przejdź</a></td>
-      <td>Kalkulator remontu kompleksowego – kosztorys AI z robocizną, materiałami i transportem</td>
+      <td>Kalkulator remontu kompleksowego – kosztorys AI z robocizną, materiałami i transportem (pierwsza analiza AI za darmo, pełna wycena w PRO)</td>
     </tr>
     <tr>
       <td>Interior Design Quote Calculator</td>
       <td><a href="https://airenovationcalculator.com/interior-design">Go to Tool</a></td>
       <td><a href="https://kalkulatorremontu.pl/dla-projektantow-wnetrz">Przejdź</a></td>
-      <td>Kalkulator wyceny projektu dla projektantów wnętrz i architektów</td>
+      <td>Kalkulator wyceny projektu dla projektantów wnętrz i architektów (pierwsza analiza AI za darmo, pełna wycena w PRO)</td>
     </tr>
     <tr>
       <td>Damage Assessment Calculator</td>
       <td><a href="https://airenovationcalculator.com/damage-assessment">Go to Tool</a></td>
       <td><a href="https://kalkulatorremontu.pl/wyceny-szkod">Przejdź</a></td>
-      <td>Wycena szkód po zalaniu lub pożarze – dokumentacja dla ubezpieczyciela</td>
+      <td>Wycena szkód po zalaniu lub pożarze – dokumentacja dla ubezpieczyciela (pierwsza analiza AI za darmo, pełna wycena w PRO)</td>
     </tr>
     <tr>
       <td>PRO Calculators for Contractors</td>
       <td><a href="https://airenovationcalculator.com/pro-calculators">Go to Tool</a></td>
       <td><a href="https://kalkulatorremontu.pl/pro">Przejdź</a></td>
-      <td>Kalkulatory PRO dla fachowców – elektryka, klimatyzacja, glazura, pompy ciepła i inne</td>
+      <td>Kalkulatory PRO dla fachowców – elektryka, klimatyzacja, glazura, pompy ciepła i inne (PRO przez 30 dni za darmo dla nowych kont firmowych)</td>
     </tr>
     <tr>
       <td>Renovation Product Clipper (Chrome extension)</td>

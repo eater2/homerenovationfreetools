@@ -10,10 +10,10 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 
 - Paint Calculator [own] | https://airenovationcalculator.com/paint-calculator | https://kalkulatorremontu.pl/kalkulator-farb | Paint and primer quantity for walls and ceilings
 - Tile Calculator [own] | https://airenovationcalculator.com/tile-calculator | https://kalkulatorremontu.pl/kalkulator-plytek | Number of tiles, adhesive and grout for floors and walls
-- Renovation Cost Estimator (AI) [own] | https://airenovationcalculator.com/renovation-work | https://kalkulatorremontu.pl/remont-kompleksowy | AI estimate of a complete renovation: labour, materials and transport
-- Interior Design Quote Calculator [own] | https://airenovationcalculator.com/interior-design | https://kalkulatorremontu.pl/dla-projektantow-wnetrz | Pricing calculator for interior designers and architects quoting a project
-- Damage Assessment Calculator [own] | https://airenovationcalculator.com/damage-assessment | https://kalkulatorremontu.pl/wyceny-szkod | Cost of flood or fire damage, with documentation for the insurer
-- PRO Calculators for Contractors [own] | https://airenovationcalculator.com/pro-calculators | https://kalkulatorremontu.pl/pro | PRO calculators for trades: electrical, air conditioning, tiling, heat pumps and more
+- Renovation Cost Estimator (AI) [own] | https://airenovationcalculator.com/renovation-work | https://kalkulatorremontu.pl/remont-kompleksowy | AI estimate of a complete renovation: labour, materials and transport (first AI analysis free, full prices in PRO)
+- Interior Design Quote Calculator [own] | https://airenovationcalculator.com/interior-design | https://kalkulatorremontu.pl/dla-projektantow-wnetrz | Pricing calculator for interior designers and architects quoting a project (first AI analysis free, full prices in PRO; designer template in Polish)
+- Damage Assessment Calculator [own] | https://airenovationcalculator.com/damage-assessment | https://kalkulatorremontu.pl/wyceny-szkod | Cost of flood or fire damage, with documentation for the insurer (first AI analysis free, full prices in PRO; damage template in Polish)
+- PRO Calculators for Contractors [own] | https://airenovationcalculator.com/pro-calculators | https://kalkulatorremontu.pl/pro | PRO calculators for trades: electrical, air conditioning, tiling, heat pumps and more (PRO free for 30 days for new company accounts; trade templates in Polish)
 - Renovation Product Clipper (Chrome extension) [own] | - | https://chromewebstore.google.com/detail/cjgoinldpeaojenfifgpafpamjjhhpld | Chrome extension in Polish: saves a shop product with its price and photo to your renovation project (free account)
 - Flooring Calculator | https://measuresquare.com/tools/flooring-calculator/ | - | Flooring quantity for a room
 - Concrete Calculator | https://www.inchcalculator.com/concrete-calculator/ | - | Concrete volume for slabs, footings and columns
