@@ -286,6 +286,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "topsoil-calculator",
+    "name": "Topsoil Calculator",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Estimates cubic yards, tons, and bags of topsoil for lawns and garden beds from area and depth.",
+    "desc_pl": "Oblicza ilość ziemi do trawników i rabat na podstawie powierzchni i głębokości.",
+    "url_en": "https://diycalculator.org/topsoil-calculator/",
+    "maintainer_tool": false
+  },
+  {
     "id": "grass-seed-calculator",
     "name": "Grass Seed Calculator",
     "category": "calculators",

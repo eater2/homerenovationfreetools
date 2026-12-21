@@ -197,6 +197,12 @@
       <td>Kalkulator ściółki ogrodowej – ilość i objętość</td>
     </tr>
     <tr>
+      <td>Topsoil Calculator</td>
+      <td><a href="https://diycalculator.org/topsoil-calculator/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Oblicza ilość ziemi do trawników i rabat na podstawie powierzchni i głębokości.</td>
+    </tr>
+    <tr>
       <td>Grass Seed Calculator</td>
       <td><a href="https://www.omnicalculator.com/biology/grass-seed">Go to Tool</a></td>
       <td>—</td>
