@@ -226,6 +226,13 @@
           "desc_en": "Mulch volume for garden beds"
         },
         {
+          "id": "topsoil-calculator",
+          "name": "Topsoil Calculator",
+          "en": "https://diycalculator.org/topsoil-calculator/",
+          "desc_pl": "Oblicza ilość ziemi do trawników i rabat na podstawie powierzchni i głębokości.",
+          "desc_en": "Estimates cubic yards, tons, and bags of topsoil for lawns and garden beds from area and depth."
+        },
+        {
           "id": "grass-seed-calculator",
           "name": "Grass Seed Calculator",
           "en": "https://www.omnicalculator.com/biology/grass-seed",
