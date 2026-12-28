@@ -369,6 +369,7 @@
       <td><a href="https://generator-size-calculator-sigma.vercel.app/">Go to Tool</a></td>
       <td>—</td>
       <td>Kalkulator mocy agregatu – waty rozruchowe i robocze urządzeń domowych</td>
+</tr><tr><td>HomeCostCalcPro Paint Calculator</td><td><a href="https://homecostcalcpro.com/paint-calculator.html">Go to Tool</a></td><td>—</td><td>Free paint quantity and cost estimator</td>
     </tr>
   </tbody>
 </table>
