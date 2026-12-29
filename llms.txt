@@ -62,6 +62,7 @@ Fields per line: name | English link | Polish link | what it does | rating (when
 - Voltage Drop Calculator | https://www.calculator.net/voltage-drop-calculator.html | - | Voltage drop in an electrical circuit
 - Lumen Calculator | https://www.omnicalculator.com/physics/lumen | - | Lighting: lumens, lux and number of fixtures
 - Electricity Cost Calculator | https://www.calculator.net/electricity-calculator.html | - | Electricity cost of appliances
+- SEER2 Cooling Savings Calculator | https://hvacseek.com/calculators/seer2-savings/ | - | Compare annual cooling electricity use and cost for two SEER2 ratings using your current cooling consumption and electricity rate.
 - Solar Panel Calculator | https://www.omnicalculator.com/ecology/solar-panel | - | Number of solar panels and system size
 - Electrification Savings Calculator (Rewiring America) | https://homes.rewiringamerica.org/calculator | - | Rebates and savings for heat pumps, solar and insulation (USA)
 - Generator Size Calculator | https://generator-size-calculator-sigma.vercel.app/ | - | Generator size from running and starting watts of home appliances
