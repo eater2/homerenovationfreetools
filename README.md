@@ -353,6 +353,12 @@
       <td>Kalkulator kosztu prądu zużywanego przez urządzenia</td>
     </tr>
     <tr>
+      <td>SEER2 Cooling Savings Calculator</td>
+      <td><a href="https://hvacseek.com/calculators/seer2-savings/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Porównanie rocznego zużycia energii i kosztów chłodzenia dla dwóch klimatyzatorów o różnych wskaźnikach SEER2</td>
+    </tr>
+    <tr>
       <td>Solar Panel Calculator</td>
       <td><a href="https://www.omnicalculator.com/ecology/solar-panel">Go to Tool</a></td>
       <td>—</td>

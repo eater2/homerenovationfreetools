@@ -546,6 +546,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "seer2-cooling-savings-calculator",
+    "name": "SEER2 Cooling Savings Calculator",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Compare annual cooling electricity use and cost for two SEER2 ratings using your current cooling consumption and electricity rate.",
+    "desc_pl": "Porównanie rocznego zużycia energii i kosztów chłodzenia dla dwóch klimatyzatorów o różnych wskaźnikach SEER2",
+    "url_en": "https://hvacseek.com/calculators/seer2-savings/",
+    "maintainer_tool": false
+  },
+  {
     "id": "solar-panel-calculator",
     "name": "Solar Panel Calculator",
     "category": "calculators",
