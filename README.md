@@ -370,6 +370,12 @@
       <td>—</td>
       <td>Kalkulator mocy agregatu – waty rozruchowe i robocze urządzeń domowych</td>
     </tr>
+    <tr>
+      <td>Compound Miter Calculator</td>
+      <td><a href="https://z-ax.com/protractor/compound-miter-calculator/">Go to Tool</a></td>
+      <td>—</td>
+      <td>Kalkulator kątów cięcia: ustawienie piły (kąt ukośny i skos) dla listew przysufitowych i skrzynek o pochylonych ściankach</td>
+    </tr>
   </tbody>
 </table>
 
