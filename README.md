@@ -185,6 +185,12 @@
       <td>Kalkulator średnicy rur</td>
     </tr>
     <tr>
+      <td>Under-Sink Clearance Calculator</td>
+      <td><a href="https://everydayworthyhome.com/under-sink-organizers-around-plumbing/#worksheet">Go to Tool</a></td>
+      <td>—</td>
+      <td>Sprawdź, czy wysuwany kosz zmieści się po lewej lub prawej stronie odpływu, z uwzględnieniem zawiasów i rur.</td>
+    </tr>
+    <tr>
       <td>Carpet Calculator</td>
       <td><a href="https://www.inchcalculator.com/carpet-calculator/">Go to Tool</a></td>
       <td>—</td>

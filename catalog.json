@@ -266,6 +266,16 @@
     "maintainer_tool": false
   },
   {
+    "id": "under-sink-clearance-calculator",
+    "name": "Under-Sink Clearance Calculator",
+    "category": "calculators",
+    "category_name": "Free Renovation Calculators",
+    "desc_en": "Compare both sides of a sink cabinet for a pull-out rack, allowing for hinges and pipes.",
+    "desc_pl": "Sprawdź, czy wysuwany kosz zmieści się po lewej lub prawej stronie odpływu, z uwzględnieniem zawiasów i rur.",
+    "url_en": "https://everydayworthyhome.com/under-sink-organizers-around-plumbing/#worksheet",
+    "maintainer_tool": false
+  },
+  {
     "id": "carpet-calculator",
     "name": "Carpet Calculator",
     "category": "calculators",
