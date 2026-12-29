@@ -212,6 +212,13 @@
           "desc_en": "Pipe diameter for a plumbing run"
         },
         {
+          "id": "under-sink-clearance-calculator",
+          "name": "Under-Sink Clearance Calculator",
+          "en": "https://everydayworthyhome.com/under-sink-organizers-around-plumbing/#worksheet",
+          "desc_pl": "Sprawdź, czy wysuwany kosz zmieści się po lewej lub prawej stronie odpływu, z uwzględnieniem zawiasów i rur.",
+          "desc_en": "Compare both sides of a sink cabinet for a pull-out rack, allowing for hinges and pipes."
+        },
+        {
           "id": "carpet-calculator",
           "name": "Carpet Calculator",
           "en": "https://www.inchcalculator.com/carpet-calculator/",
